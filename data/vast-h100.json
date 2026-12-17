@@ -1,8 +1,8 @@
 {
  "source": "console.vast.ai public offers API, H100 SXM on-demand, per GPU-hour",
- "updated": "2026-12-16T19:42:27Z",
- "offers": 10,
- "min": 2.162,
- "median": 3.401,
- "max": 5.207
+ "updated": "2026-12-17T01:06:08Z",
+ "offers": 11,
+ "min": 1.789,
+ "median": 2.937,
+ "max": 4.138
 }
